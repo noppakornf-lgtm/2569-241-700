@@ -13,16 +13,14 @@
     <p>
         <input type="text" id="name" name="name"
                placeholder="ชื่อ"
-               required minlength="4" maxlength="20"
-               pattern="[a-zA-Z0-9_]+"
+               required minlength="4"
                title="ใช้ได้เฉพาะ a-z, 0-9 และ _ ความยาว 4-20 ตัว">
     </p>
 
     <p>
         <input type="text" id="surname" name="surname"
                placeholder="นามสกุล"
-               required minlength="4" maxlength="20"
-               pattern="[a-zA-Z0-9_]+"
+               required minlength="4"
                title="ใช้ได้เฉพาะ a-z, 0-9 และ _ ความยาว 4-20 ตัว">
     </p>
     
@@ -63,7 +61,7 @@
     </p>
 
     <p>
-        <input type="checkbox" id="policy" name="policy">
+        <input type="checkbox" id="policy" name="policy" required>
         <label for="policy"> ฉันได้อ่านและยอมรับ<a href="#">นโยบายความเป็นส่วนตัว</a>และ<a href="#">ข้อกำหนดการ</a>ใช้ของบริษัท</label><br>
     </p>
     <p>
@@ -72,7 +70,7 @@
     </p>
 
     <p>
-        <input type="submit"onclick="alert('ลงทะเบียนเรียบร้อย')" value="สมัครสมาชิก">
+        <input type="submit" value="สมัครสมาชิก">
     </p>
     </form>
 
