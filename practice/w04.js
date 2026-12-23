@@ -75,3 +75,22 @@ break
 default:
 console.log('Invalid day')
 }
+
+// ---------- W04-P4: ลูป ----------
+let round = 0
+while (round < 3) {
+console.log('round', round)
+round++
+}
+
+for (let n = 1; n <= 12; n++) {
+console.log(`2 x ${n} = ${2 * n}`)
+}
+
+let evenCount = 0
+for (let n = 1; n <= 20; n++) {
+if (n % 2 === 0) {
+evenCount++
+}
+}
+console.log('เลขคู่ 1-20 มี', evenCount, 'ตัว')
